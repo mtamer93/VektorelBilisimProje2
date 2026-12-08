@@ -29,6 +29,7 @@ Youtube Açıklama Videosu: -
 
 ## Yemek Tarifi Silme
 📌Kullanıcı adı veya yemeğin adı girilerek ilgili kayıt silinir.
+
 <img width="506" height="194" alt="yemek silmek" src="https://github.com/user-attachments/assets/5324f449-6a5f-4704-8047-b5d80f1cb79b" />
 
 ## Yemek Tarifi Arama
