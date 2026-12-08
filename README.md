@@ -5,7 +5,7 @@ Kullanıcıların yemek tarifi ekleyip, düzeltebildikleri bir program.
 
 Terminal/komut satırı üzerinden çalışan, yemek tarifi listeleme, ekleme, silme, güncelleme ve arama özelliklerini tek menüde toplayan etkileşimli bir Python konsol uygulamasıdır.
 
-Youtube Açıklama Videosu: -
+Youtube Açıklama Videosu: https://youtu.be/DuNQQX62cmc
 
 ## YEMEK TARİFİ PROGRAMI - Menü Özellikleri
 
