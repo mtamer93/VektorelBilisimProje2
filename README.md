@@ -9,11 +9,11 @@ Youtube Açıklama Videosu: -
 
 ## YEMEK TARİFİ PROGRAMI - Menü Özellikleri
 
-1. **Yemek Tariflerini Gör:** Temel matematiksel işlemlerin gerçekleştirilmesi.
-2. **Yemek Tarifi Ekle:** Konsol tabanlı mini oyun seçenekleri.
-3. **Yemek Tarifi Sil:** Terminal/grafik üzerinden çeşitli geometrik şekillerin oluşturulması.
-4. **Yemek Tarifi Güncelle:** Tarih ve takvim bilgilerinin görüntülenmesi.
-5. **Yemek Tarifi Ara:** Belirlenen aralık ve adımlarla ritmik sayma işlemleri.
+1. **Yemek Tariflerini Gör:** Tüm tarifler listelenir.
+2. **Yemek Tarifi Ekle:** Yeni bir kullanıcı adı, isim ve tarif bilgileriyle yeni tarif eklenir.
+3. **Yemek Tarifi Sil:** Kullanıcı adı veya yemek adı girilerek ilgili kayıt silinir.
+4. **Yemek Tarifi Güncelle:** Kullanıcı adı veya yemek adı girilerek ilgili kayıt değiştirilip güncellenir.
+5. **Yemek Tarifi Ara:** Kullanıcı adı veya yemeğin adı girilerek arama yapılır ve gösterilir.
 6. **Çıkış:** Uygulamadan güvenli çıkış.
 
 ## Ana Menü
@@ -21,15 +21,19 @@ Youtube Açıklama Videosu: -
 
 ## Listeleme
 <img width="1096" height="388" alt="listeleme" src="https://github.com/user-attachments/assets/fe537048-8dd7-4590-8838-4215c2472d9b" />
+Program dosyada kayıtlı olan tüm yemek tarilerini listeler.
 
 ## Yemek Tarifi Ekleme
 <img width="486" height="312" alt="yemek eklemek" src="https://github.com/user-attachments/assets/a116568c-ff1a-48bd-a85a-eca2c376d213" />
+Kullanıcı adı, isim, tarifin adı, malzemeler, yapılışı ve pişirme süresi girilerek yeni bir tarif eklenir.
 
 ## Yemek Tarifi Silme
 <img width="506" height="194" alt="yemek silmek" src="https://github.com/user-attachments/assets/5324f449-6a5f-4704-8047-b5d80f1cb79b" />
+Kullanıcı adı veya yemeğin adı girilerek ilgili kayıt silinir.
 
 ## Yemek Tarifi Arama
 <img width="1100" height="345" alt="yemek arama" src="https://github.com/user-attachments/assets/d96e4f3a-726a-460c-808e-88bd9150e442" />
+Kullanıcı adı veya yemeğin adı girilerek ilgili kayıt aranılır ve listelenir.
 
 
 
