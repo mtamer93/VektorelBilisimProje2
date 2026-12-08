@@ -21,10 +21,12 @@ Youtube Açıklama Videosu: -
 
 ## Listeleme
 📌Program dosyada kayıtlı olan tüm yemek tarilerini listeler.
+
 <img width="1096" height="388" alt="listeleme" src="https://github.com/user-attachments/assets/fe537048-8dd7-4590-8838-4215c2472d9b" />
 
 ## Yemek Tarifi Ekleme
 📌Kullanıcı adı, isim, tarifin adı, malzemeler, yapılışı ve pişirme süresi girilerek yeni bir tarif eklenir.
+
 <img width="486" height="312" alt="yemek eklemek" src="https://github.com/user-attachments/assets/a116568c-ff1a-48bd-a85a-eca2c376d213" />
 
 ## Yemek Tarifi Silme
@@ -34,4 +36,5 @@ Youtube Açıklama Videosu: -
 
 ## Yemek Tarifi Arama
 📌Kullanıcı adı veya yemeğin adı girilerek ilgili kayıt aranılır ve listelenir.
+
 <img width="1100" height="345" alt="yemek arama" src="https://github.com/user-attachments/assets/d96e4f3a-726a-460c-808e-88bd9150e442" />
